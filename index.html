@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Aroma</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <header>
+        <div class="header-left">
+          <div class="header-logo">
+            <img src="./images/logo1.jpg" alt="Cafe Aroma logo" />
+          </div>
+
+          <nav class="navbar">
+            <a href="#mainSection">Main</a>
+            <a href="#aboutSection">About</a>
+            <a href="#articleSection">Articles</a>
+            <a href="#brewSection">Brews</a>
+            <a href="#contactSection">Contact</a>
+          </nav>
+
+          <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+
+        <div class="header-right">
+          <h1>Cafe Aroma</h1>
+          <p>Pure Coffee Bliss</p>
+        </div>
+      </header>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#mainSection">Main</a>
+        <a href="#aboutSection">About</a>
+        <a href="#articleSection">Articles</a>
+        <a href="#brewSection">Brews</a>
+        <a href="#contactSection">Contact</a>
+      </div>
+
+      <main>
+        <section class="row-first">
+          <div class="main" id="mainSection">
+            <div class="main-content">
+              <span class="main-tag">Cafe Aroma</span>
+              <h2>Brewed Fresh,<br />Served Warm</h2>
+              <p>
+                Crafted with handpicked beans and a cozy atmosphere for every
+                coffee lover.
+              </p>
+              <a href="#" class="main-btn">Visit us</a>
+            </div>
+          </div>
+
+          <div class="about" id="aboutSection">
+            <div class="about-content">
+              <span class="about-tag">About Us</span>
+              <h2>A Cozy Place For Coffee And Conversation</h2>
+              <p>
+                We are not just about coffee. We create a warm space where
+                friendships grow, ideas begin, and every cup feels special.
+              </p>
+              <a href="#" class="about-btn">Learn More</a>
+            </div>
+          </div>
+
+          <div class="articles" id="articleSection">
+            <div class="articles-overlay">
+              <h2>Articles & Tips</h2>
+
+              <div class="card">
+                <h3>Perfect Brew Guide</h3>
+                <p>
+                  Learn simple steps to brew the perfect cup of coffee at home.
+                </p>
+              </div>
+
+              <div class="card">
+                <h3>Coffee Benefits</h3>
+                <p>Discover how coffee boosts energy and improves focus.</p>
+              </div>
+
+              <div class="card">
+                <h3>Bean Selection</h3>
+                <p>
+                  Understand how to choose the best coffee beans for rich
+                  flavor.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="row-second">
+          <div class="brews" id="brewSection">
+            <h2>Top Categories</h2>
+            <p class="brews-subtitle">
+              Explore the most loved coffee picks this week
+            </p>
+
+            <div class="brew-grid">
+              <div class="brew-card brew-card-1">
+                <span>Hot Chocolate</span>
+              </div>
+
+              <div class="brew-card brew-card-2">
+                <span>Espresso Coffee</span>
+              </div>
+
+              <div class="brew-card brew-card-3">
+                <span>Mocha Coffee</span>
+              </div>
+
+              <div class="brew-card brew-card-4">
+                <span>Latte Coffee</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contacts" id="contactSection">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea placeholder="Your Message" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
